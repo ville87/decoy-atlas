@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>About - Decoy Atlas</title><link rel="stylesheet" href="assets/css/styles.css"></head>
+<body><header class="site-header"><a class="brand" href="./">Decoy Atlas</a><nav aria-label="Primary"><a href="techniques.html">Techniques</a><a href="scenarios.html">Scenarios</a><a href="mechanisms.html">Mechanisms</a><a href="projects.html">Projects</a><a href="about.html" aria-current="page">About</a></nav></header>
+<div class="wip-banner"><strong>Work in Progress:</strong> Features, content and functionality are subject to change. Some sections may be incomplete or not yet fully functional.</div>
+<main>
+<article class="detail"><p class="eyebrow">Methodology</p><h1>How to read this catalog</h1>
+<h2>Terms</h2><dl><dt>Honeypot</dt><dd>An intentionally exposed system or service that is monitored to observe interaction.</dd><dt>Honeytoken</dt><dd>A synthetic credential, document, URL, DNS name, or other marker that has no legitimate use.</dd><dt>Decoy asset</dt><dd>A synthetic resource, identity, file, or service intended to resemble a real asset.</dd><dt>Canary</dt><dd>A condition that indicates interaction or use when it fires, such as a callback or alert.</dd></dl>
+<h2>Discovery, access, and use</h2><p>A mechanism may trigger when an attacker discovers it, attempts access, completes access, opens a file, or uses a credential. A catalog entry identifies the trigger explicitly; absence of an alert should not be interpreted as absence of activity.</p>
+<h2>ATT&amp;CK mappings</h2><p>Mappings indicate plausible defensive opportunities associated with attacker behavior. They are editorial selections, not evidence that a mechanism detects every procedure under a technique. Technique names and official links are cross-checked against MITRE ATT&amp;CK.</p>
+<h2>Project verification</h2><p>Project entries use the project's repository or official documentation for descriptions and licenses. Maintenance status and capabilities can change; check the source and test in a controlled environment before use.</p>
+<h2>Operating boundaries</h2><p>Deploy decoys only within an authorized, isolated environment. Do not place real secrets or sensitive data in them, and do not expose a decoy as an unintended route to production. Creating a decoy does not guarantee alerting: collection and monitoring must be configured and tested.</p>
+<p><a class="button" href="CONTRIBUTING.md">Contribution guide</a></p></article></main>
+<footer>Defensive reference only. Validate mappings and deployment details in your environment.</footer>
+<script src="assets/js/data-loader.js"></script><script src="assets/js/render.js"></script><script src="assets/js/app.js"></script></body></html>

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Decoy Atlas</title>
+  <meta name="description" content="A defender's catalog of deception mechanisms, attacker scenarios, and open-source tools.">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="./">Decoy Atlas</a>
+    <nav aria-label="Primary">
+      <a href="techniques.html">Techniques</a>
+      <a href="scenarios.html">Scenarios</a>
+      <a href="mechanisms.html">Mechanisms</a>
+      <a href="projects.html">Projects</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+  <div class="wip-banner"><strong>Work in Progress:</strong> Features, content and functionality are subject to change. Some sections may be incomplete or not yet fully functional.</div>
+  <main>
+    <section class="hero">
+      <p class="eyebrow">Defensive reference catalog</p>
+      <h1>Map attacker behavior to practical deception opportunities</h1>
+      <p>Explore curated MITRE ATT&amp;CK mappings, concrete deception mechanisms, and open-source tools. This is a design reference, not a deployment platform.</p>
+      <form class="search-form" id="home-search" role="search">
+        <label for="home-search-input">Search the catalog</label>
+        <div class="search-row">
+          <input id="home-search-input" name="q" type="search" placeholder="Technique ID, name, keyword, mechanism, or scenario" autocomplete="off">
+          <button type="submit">Search techniques</button>
+        </div>
+      </form>
+    </section>
+    <section class="card-grid three" aria-label="Catalog areas">
+      <a class="card" href="techniques.html"><strong>MITRE ATT&amp;CK techniques</strong><span>Search behaviors and their documented deception opportunities.</span></a>
+      <a class="card" href="scenarios.html"><strong>Attacker scenarios</strong><span>Review realistic sequences and their likely telemetry triggers.</span></a>
+      <a class="card" href="projects.html"><strong>Open-source projects</strong><span>Find tools that can support or implement a selected mechanism.</span></a>
+    </section>
+    <section>
+      <div class="section-heading"><h2>Featured scenarios</h2><a href="scenarios.html">Browse all</a></div>
+      <div id="featured-scenarios" class="card-grid three"><p class="muted">Loading catalog...</p></div>
+    </section>
+  </main>
+  <footer>Defensive reference only. Validate mappings and deployment details in your environment.</footer>
+  <script src="assets/js/data-loader.js"></script>
+  <script src="assets/js/render.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

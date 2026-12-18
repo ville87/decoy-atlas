@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ATT&CK Techniques - Decoy Atlas</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="./">Decoy Atlas</a>
+    <nav aria-label="Primary"><a href="techniques.html" aria-current="page">Techniques</a><a href="scenarios.html">Scenarios</a><a href="mechanisms.html">Mechanisms</a><a href="projects.html">Projects</a><a href="about.html">About</a></nav>
+  </header>
+  <div class="wip-banner"><strong>Work in Progress:</strong> Features, content and functionality are subject to change. Some sections may be incomplete or not yet fully functional.</div>
+  <main>
+    <h1 id="page-title">ATT&amp;CK techniques</h1>
+    <div id="detail"><section class="toolbar" id="technique-toolbar">
+      <div class="field"><label for="catalog-search">Search techniques</label><input id="catalog-search" type="search" placeholder="ID, name, tactic, description, or keyword"></div>
+      <div class="field"><label for="tactic-filter">Tactic</label><select id="tactic-filter"><option value="">All tactics</option></select></div>
+      <div class="field"><label for="platform-filter">Platform</label><select id="platform-filter"><option value="">All platforms</option></select></div>
+      <button id="reset-techniques" class="secondary" type="button">Reset</button>
+    </section><p id="result-count" class="muted"></p><div id="technique-results" class="catalog-list"></div></div>
+  </main>
+  <footer>Defensive reference only. Validate mappings and deployment details in your environment.</footer>
+  <script src="assets/js/data-loader.js"></script><script src="assets/js/render.js"></script><script src="assets/js/search.js"></script><script src="assets/js/app.js"></script>
+</body>
+</html>
